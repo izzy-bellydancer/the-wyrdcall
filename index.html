@@ -3,17 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>THE WYRDCALL · Edmonton 2027 Inaugural Festival | June 12–13, 2027</title>
-  <meta name="description" content="Save the date for The Wyrdcall — Edmonton Inaugural Festival (June 12–13, 2027), Alberta's dark fusion dance festival." />
+  <title>THE WYRDCALL · Edmonton 2027 Inaugural Festival | June 11–13, 2027</title>
+  <meta name="description" content="Save the date for The Wyrdcall — Edmonton Inaugural Festival (June 11–13, 2027). Featuring headliner Daewen of the Stygian Collective, workshops, The Shadow Stage, and a vendor bazaar." />
   <meta property="og:title" content="THE WYRDCALL · Edmonton 2027 Inaugural Festival" />
-  <meta property="og:description" content="June 12–13, 2027 · Edmonton, Alberta. Save the date." />
+  <meta property="og:description" content="June 11–13, 2027 · Edmonton, Alberta. Featuring headliner Daewen of the Stygian Collective. Save the date." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand-mark" href="index.html" aria-label="The Wyrdcall Home">
+        <img src="assets/logo.png" alt="The Wyrdcall Emblem" width="50" height="50" />
+        <span class="brand-mark__text">The Wyrdcall</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#headliner">2027 Headliner</a></li>
+          <li><a href="#shadow-stage">Shadow Stage</a></li>
+          <li><a href="#coven-rules">Coven Rules</a></li>
+          <li><a class="nav-cta" href="#contact">Stay Updated</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
   <main id="main">
     <section class="hero">
       <svg class="hero__celestial" viewBox="0 0 600 600" fill="none" stroke="currentColor" stroke-width="0.7" aria-hidden="true">
@@ -27,17 +55,20 @@
       </svg>
 
       <div class="container hero__inner">
+        <div class="hero__emblem">
+          <img src="assets/logo.png" alt="The Wyrdcall Emblem" width="140" height="140" />
+        </div>
         <span class="eyebrow">Alberta's Dark Fusion Dance Festival</span>
         <h1>The Wyrdcall</h1>
-        <p class="hero__date">June 12–13, 2027 · Edmonton, AB</p>
+        <p class="hero__date">June 11–13, 2027 · Edmonton, AB</p>
         <p class="hero__tagline">
-          <strong>Something weird is coming...</strong> </p>
+          <strong>Answer the call.</strong> </p>
         </div>
     </section>
 
     <section class="facts-strip" aria-label="Countdown to The Wyrdcall 2027">
       <div class="container">
-        <div class="facts-grid" id="countdown" data-target="2027-06-12T10:00:00-06:00">
+        <div class="facts-grid" id="countdown" data-target="2027-06-11T18:00:00-06:00">
           <div class="fact-item">
             <span class="fact-item__label">Days</span>
             <span class="fact-item__value" id="cd-days">--</span>
@@ -63,9 +94,103 @@
           <button class="btn btn--primary" type="button" id="add-to-calendar-btn">
             Add to Calendar
           </button>
-          </div>
+          <a class="btn btn--outline" href="#contact">Sign Up for Updates</a>
+        </div>
       </div>
     </section>
+    <section class="section" id="about">
+      <div class="container container--narrow text-center">
+        <h2>A festival for those who move differently through the world.</h2>
+        <p class="lead">
+          The Wyrdcall is built around a simple belief: you shouldn't have to check your strangeness at the door to find your people.
+        </p>
+        <p>
+          The Wyrdcall is Alberta’s annual gathering for fusion dancers, curious bellydancers, darklings, weirdos, and alternative movement artists. Join us in <strong>Edmonton, Alberta on June 11–13, 2027</strong> for an inaugural weekend of workshops, performance, connection, and celebration of the dark side of artistic expression.
+        </p>
+        <p>Rooted in dark fusion bellydance and open to unconventional forms of movement, The Wyrdcall brings together artists, performers, and curious creatures in a fierce, welcoming space where individuality is celebrated and artistic boundaries are yours to challenge. Whether you're an established performer, a curious newcomer, or simply drawn to the darker, weirder side of dance, there's a place for you here.</p>
+        <p class="muted">
+          <i>Studio and venue details are currently being finalized and will be announced at a later date.</i>
+        </p>
+      </div>
+    </section>
+    <section class="section section--ash" id="headliner">
+      <div class="container">
+        <div class="split-grid">
+          <div>
+            <span class="eyebrow">2027 Inaugural Gathering</span>
+            <h2>Featured Headliner</h2>
+            <h3>Daewen of the Stygian Collective</h3>
+            <p>
+              Daewen is the founder of <a href="https://stygian.dance" target="_blank" rel="noopener noreferrer">The Stygian Collective</a> and the pioneer of Metal Fusion dance—a dark, powerful blend of heavy music and fusion belly dance. Drawing inspiration from metal riffs, horror, emotion, mythology, and her mentors, she’s carved a niche in the fusion world as both a performer and instructor.
+            </p>
+            <p>
+              Since 2020, Daewen has built a thriving international dance community, producing online festivals, leading workshops, and offering a comprehensive Stygian Certification Program for dancers of all levels. She has studied extensively in the fusion style with many top-tier instructors, with the most inspiring being Ariellah, Silvia Salamanca, Michelle Sorensen, Belladonna, and her dance bestie Ami Amoré!
+            </p>
+            <p>
+              Daewen was a headlining instructor for the inaugural Gothla Australia and Atlanta, as well as a featured instructor at festivals like Bayou Belly Festivale in Louisiana, the Brightening in Las Vegas, Stone Soup in Kansas City, and the Great Lakes Belly Dance Convention in Michigan. 
+            </p>
+            <p>
+              With a background in psychology, coaching, and rune divination, she combines technical expertise, magical flair, emotional depth, and a passion for personal growth to support dancers both on and off the stage. Known as “Mama Stygian,” Daewen balances her dark, powerful performances with warmth, humor, and a deep commitment to community.
+            </p>
+            <div class="btn-group" style="margin-top: 1.85rem;">
+              <a class="btn btn--primary" href="https://stygian.dance" target="_blank" rel="noopener noreferrer">Visit stygian.dance</a>
+              <a class="btn btn--outline" href="#contact">Get Workshop Alerts</a>
+            </div>
+          </div>
+
+          <aside class="headliner-frame" aria-label="Headliner Spotlight">
+            <div class="headliner-card">
+              <div class="headliner-photo-slot" style="width: 330px; height: 330px;">
+                <img src="assets/Daewen-Stygian-bio.png" alt="Daewen of the Stygian Collective" style="object-position: top center;" />
+              </div>
+              <p class="headliner-card__role">2027 Featured Headliner</p>
+              <h3>Daewen</h3>
+              <p class="headliner-card__collective">Founder, Stygian Collective · Pioneer of Metal Fusion</p>
+              <ul class="headliner-list">
+                <li><strong>Workshops:</strong> Dark & metal fusion training (topics announced soon!)</li>
+                <li><strong>Performance:</strong> Featured headliner for The Shadow Stage</li>
+                <li><strong>Website:</strong> <a href="https://stygian.dance" target="_blank" rel="noopener noreferrer">stygian.dance</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shadow-stage" style="padding-bottom: 2rem;">
+      <div class="container">
+        <div class="manuscript-box">
+          <span class="eyebrow">Evening Showcase & Gathering</span>
+          <h2 style="color: #E8E0D2;">The Shadow Stage</h2>
+          <p class="lead">We want to see your Wyrd.</p>
+          <p>
+            The Shadow Stage is the beating heart of The Wyrdcall: an atmospheric evening celebrating dark fusion, theatricality, and unconventional movement. Gather close as we celebrate our diverse community!
+          </p>
+          <p>
+            <i>There is no set theme. Come as you are, and create without compromise.
+          </i></p>
+              <p class="lead">Call for Artists will be out soon!</p>
+        
+        </div>
+      </div>
+    </section>
+
+       <section class="section section--bone" id="coven-rules">
+      <div class="container container--narrow">
+        <div class="manuscript-box">
+          <span class="eyebrow">Community Care & Safety</span>
+          <h2>Our Coven Rules</h2>
+          <p class="lead"><strong>Come as you are, and respect the circle.</strong></p>
+          <p>
+            The Wyrdcall is committed to creating a fierce, welcoming, and inclusive environment for all. All genders, identities, bodies, backgrounds, and artistic expressions belong here.
+          </p>
+          <p>
+            Respect for all venue rules, fellow artists, participants, and staff is non-negotiable. Bigotry, racism, transphobia, ableism, harassment, non-consensual photography, sexualization, and discrimination of any kind have no place here.
+          </p>
+        </div>
+      </div>
+    </section>
+
       <section class="section closing-call" id="contact">
       <div class="container container--narrow">
         <p class="closing-call__quote">
@@ -73,10 +198,10 @@
         </p>
         <p class="eyebrow" style="margin-bottom: 0.4rem;">Answer the call.</p>
         <p class="muted">
-          Join the list to stay in the loop.
+          Join the list for venue reveals, pricing announcements, and Call for Artists updates.
         </p>
 
-<form class="newsletter-form" id="newsletter-form" action="https://formsubmit.co/3250013c0bbde4ab6e0e729e24623773" method="POST" target="_blank">
+        <form class="newsletter-form" id="newsletter-form" action="https://formsubmit.co/3250013c0bbde4ab6e0e729e24623773" method="POST" target="_blank">
           <input type="hidden" name="_subject" value="New Mailing List Signup — The Wyrdcall 2027" />
           <input id="email-input" name="email" type="email" required placeholder="your.email@example.com" autocomplete="email" aria-label="Email address"/>
           <button class="btn btn--primary" type="submit">Join the List</button>
@@ -104,17 +229,55 @@
           THE WYRDCALL
         </p>
         <p class="muted" style="margin-top: 0.35rem;">
-          June 12–13, 2027 · Edmonton, Alberta
+          June 11–13, 2027 · Edmonton, Alberta
         </p>
       </div>
     </section>
   </main>
 
+    <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-mark" href="index.html">
+            <img src="assets/logo.png" alt="" width="36" height="36" aria-hidden="true" />
+            <span class="brand-mark__text">The Wyrdcall</span>
+          </a>
+          <p style="margin-top: 0.9rem;">
+            Alberta's dark fusion dance festival.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigate</h3>
+          <ul class="footer-links">
+            <li><a href="#headliner">Headliner: Daewen</a></li>
+            <li><a href="#shadow-stage">The Shadow Stage</a></li>
+            <li><a href="#coven-rules">Our Coven Rules</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:info@thewyrdcall.ca">info@thewyrdcall.ca</a></li>
+            <li><a href="https://www.instagram.com/thewyrdcall.ca/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.facebook.com/share/1bAQCkLE7b/" target="_blank" rel="noopener noreferrer">Facebook Event</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026–2027 Izzy Laurin · The Wyrdcall</span>
+        <span>We want to see your strange. Answer the call.</span>
+      </div>
+    </div>
+  </footer>
 
   <div class="modal-backdrop" id="launch-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-dialog">
       <button class="modal-close" type="button" aria-label="Close notice">×</button>
-      <span class="eyebrow">© 2026–2027 The Wyrdcall · Edmonton, Alberta</span>
+      <span class="eyebrow">The Wyrdcall · Edmonton 2027</span>
       <h3 id="modal-title">Coming Soon</h3>
       <p id="modal-body" class="muted" style="margin-bottom: 1.5rem;"></p>
       <a class="btn btn--primary" href="#contact" onclick="document.getElementById('launch-modal').hidden = true;">Join the Mailing List</a>

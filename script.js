@@ -1,3 +1,7 @@
+/* ==========================================================================
+   THE WYRDCALL — Lightweight Interactive Enhancements (No Build Step)
+   ========================================================================== */
+
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Mobile Navigation Drawer
   const navToggle = document.querySelector(".nav-toggle");
@@ -26,6 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // 2. Live Countdown Timer to June 12, 2027 (Edmonton MDT)
   const countdownEl = document.getElementById("countdown");
   if (countdownEl) {
     const targetTime = new Date(countdownEl.getAttribute("data-target")).getTime();
@@ -61,6 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
     setInterval(updateCountdown, 1000);
   }
 
+  // 3. Add to Calendar (.ics download for Apple, Google, Outlook)
   const calendarBtn = document.getElementById("add-to-calendar-btn");
   if (calendarBtn) {
     calendarBtn.addEventListener("click", () => {
@@ -70,13 +76,13 @@ document.addEventListener("DOMContentLoaded", () => {
         "PRODID:-//The Wyrdcall//Edmonton 2027//EN",
         "CALSCALE:GREGORIAN",
         "BEGIN:VEVENT",
-        "UID:info@thewyrdcall.ca",
+        "UID:the-wyrdcall-2027@thewyrdcall.ca",
         "DTSTAMP:20261220T000000Z",
         "DTSTART;VALUE=DATE:20270612",
         "DTEND;VALUE=DATE:20270614",
         "SUMMARY:The Wyrdcall — Edmonton 2027 Inaugural Festival",
         "LOCATION:Edmonton, Alberta (Venue TBD)",
-        "DESCRIPTION:The Wyrdcall Edmonton 2027 Inaugural Festival  More info: https://thewyrdcall.ca",
+        "DESCRIPTION:The Wyrdcall Edmonton 2027 Inaugural Festival featuring headliner Daewen of the Stygian Collective, workshops, The Shadow Stage, and Vendor Bazaar. More info: https://thewyrdcall.ca",
         "URL:https://thewyrdcall.ca",
         "END:VEVENT",
         "END:VCALENDAR"
@@ -94,6 +100,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // 4. Pre-Launch Modal for Coming-Soon Buttons
   const modal = document.getElementById("launch-modal");
   const modalTitle = document.getElementById("modal-title");
   const modalBody = document.getElementById("modal-body");
@@ -135,6 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // 5. Mailing List Form Feedback (preview until Formspree/MailerLite action URL is added)
   const newsletterForm = document.getElementById("newsletter-form");
   const formStatus = document.getElementById("form-status");
 
@@ -146,7 +154,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const emailInput = newsletterForm.querySelector('input[type="email"]');
         if (emailInput && emailInput.value.trim()) {
           formStatus.textContent =
-            "Thank you — we can now follow the thread back to you.";
+            "Thank you — your thread is noted. (Connect Formspree or MailerLite in index.html to collect live signups.)";
           emailInput.value = "";
         }
       }
