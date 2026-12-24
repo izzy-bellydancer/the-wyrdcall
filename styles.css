@@ -72,6 +72,13 @@ img {
   display: block;
 }
 
+iframe,
+video,
+embed,
+object {
+  max-width: 100%;
+}
+
 a {
   color: var(--brass-light);
   text-decoration: none;
@@ -534,9 +541,6 @@ p + p {
   color: var(--bone-muted);
 }
 
-/* ==========================================================================
-   The Inaugural Gathering & Headliner Spotlight
-   ========================================================================== */
 .split-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
@@ -695,6 +699,14 @@ p + p {
   border-bottom: 1px solid rgba(104, 112, 100, 0.25);
   align-items: baseline;
 }
+
+.headliner-frame {
+    padding: 0.65rem;
+  }
+
+  .headliner-card {
+    padding: 1.75rem 1.25rem;
+  }
 
 .schedule-row--featured {
   background: linear-gradient(90deg, rgba(113, 55, 68, 0.22), transparent);
@@ -1161,7 +1173,14 @@ p + p {
   .tracks-grid,
   .editions-grid,
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .split-grid > *,
+  .headliner-frame,
+  .headliner-card {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
   }
 }
 
